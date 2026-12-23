@@ -13,7 +13,7 @@
 
 ### 🔰 About Me
 - ****I'm Muhammad Murad Hossain****
-- 🔭 I’m currently working as a **Software Engineer (iOS)** at [**Shadhin Music Limited**](https://www.facebook.com/shadhin.co) 
+- 🔭 I’m currently working as a **Software Engineer (iOS)** at [**Shadhin Music Limited**](https://shadhin.co) 
 - 👨‍💻 I have **3+ years of experience** building iOS apps using **Swift**, **UIKit**, **SwiftUI**, and other Apple frameworks  
 - 💬 Ask me about: **iOS Development**, **Competitive Programming**, **Problem Solving**, and **Tech Mentorship**  
 - 🎯 Looking for an opportunity at a **product-based App Store company** as an iOS Developer  
